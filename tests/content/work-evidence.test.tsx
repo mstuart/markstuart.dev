@@ -6,6 +6,27 @@ import { resumeRoles } from "@/lib/data/resume";
 
 const roleEvidence = [
   {
+    role: "Member of Technical Staff at OpenAI",
+    links: [
+      {
+        label: "OpenAI Agents SDK",
+        url: "https://developers.openai.com/api/docs/guides/agents/sdk",
+      },
+      {
+        label: "OpenAI Codex SDK",
+        url: "https://developers.openai.com/codex/sdk",
+      },
+      {
+        label: "openai-node",
+        url: "https://github.com/openai/openai-node",
+      },
+      {
+        label: "Introducing GPT-6.3 Astra",
+        url: "https://openai.com/index/introducing-gpt-6-3-astra",
+      },
+    ],
+  },
+  {
     role: "Distinguished Engineer at Rocket",
     links: [
       {
@@ -129,6 +150,7 @@ describe("work evidence", () => {
       screen.getByRole("heading", { name: "Experience" }).nextElementSibling?.children ?? [],
     );
     const companyLogos: Record<string, string> = {
+      OpenAI: "/work/openai.png",
       Rocket: "/work/rocket.png",
       eBay: "/work/ebay.png",
       PayPal: "/work/paypal.png",

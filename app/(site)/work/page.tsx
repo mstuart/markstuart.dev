@@ -3,7 +3,7 @@ import { pageMetadata } from "@/lib/metadata";
 
 export const metadata = pageMetadata({
   title: "Work",
-  description: "The career: nearly two decades across PayPal, eBay, and Rocket, in short and long form.",
+  description: "The career: nearly two decades across PayPal, eBay, Rocket, and OpenAI, in short and long form.",
   path: "/work",
 });
 

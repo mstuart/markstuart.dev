@@ -18,7 +18,7 @@ export interface ResumeRole {
 }
 
 export const resumeSummary =
-  "Nearly two decades in software engineering, with platform leadership roles at PayPal, eBay, and now Rocket. Today I lead AI-enabled engineering and platform initiatives.";
+  "Nearly two decades in software engineering, with platform leadership roles at PayPal, eBay, and Rocket, and now building APIs and developer tools that power OpenAI's frontier intelligence.";
 
 export const focusAreas = [
   "AI-Enabled Engineering",
@@ -44,10 +44,40 @@ export const industryContributions = [
 
 export const resumeRoles: ResumeRole[] = [
   {
+    company: "OpenAI",
+    title: "Member of Technical Staff",
+    start: "2026-08",
+    end: "Present",
+    short:
+      "Build the APIs and developer tools that power OpenAI's frontier intelligence — including the Agents SDK and Codex SDK behind agent harnesses for companies and developers worldwide.",
+    bullets: [
+      "Build the APIs and developer tools that power OpenAI's frontier intelligence, including the Agents SDK, Codex SDK, openai-node, and agent harnesses.",
+      "Power agent harnesses for companies and developers worldwide through the Agents SDK and Codex SDK.",
+    ],
+    evidence: [
+      {
+        label: "OpenAI Agents SDK",
+        url: "https://developers.openai.com/api/docs/guides/agents/sdk",
+      },
+      {
+        label: "OpenAI Codex SDK",
+        url: "https://developers.openai.com/codex/sdk",
+      },
+      {
+        label: "openai-node",
+        url: "https://github.com/openai/openai-node",
+      },
+      {
+        label: "Introducing GPT-6.3 Astra",
+        url: "https://openai.com/index/introducing-gpt-6-3-astra",
+      },
+    ],
+  },
+  {
     company: "Rocket",
     title: "Distinguished Engineer",
     start: "2025-05",
-    end: "Present",
+    end: "2026-08",
     short:
       "Rocket's first Distinguished Engineer, leading AI-enabled engineering, API platform strategy, and post-acquisition integration.",
     bullets: [

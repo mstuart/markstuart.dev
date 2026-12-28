@@ -55,7 +55,7 @@ export const COMMANDS: Record<string, Command> = {
       lines: [
         site.name,
         "",
-        "Distinguished Engineer at Rocket. Before that PayPal and eBay. Nearly two decades turning fragmented platforms into ones that scale.",
+        "Member of Technical Staff at OpenAI, building APIs and developer tools that power frontier intelligence and agent harnesses for companies and developers worldwide. Before that Rocket, PayPal, and eBay. Nearly two decades turning fragmented platforms into ones that scale.",
         "",
         "AWARDS",
         ...awards.map((a) => `  ${a}`),

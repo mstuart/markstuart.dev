@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Mark Stuart — Distinguished Engineer";
+export const alt = "Mark Stuart — Member of Technical Staff at OpenAI";
 export const size = {
   width: 1200,
   height: 630,
@@ -51,7 +51,7 @@ export default function Image() {
             color: "#a1a1aa",
           }}
         >
-          Distinguished Engineer
+          Member of Technical Staff at OpenAI
         </div>
         <div
           style={{

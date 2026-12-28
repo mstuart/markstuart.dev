@@ -73,7 +73,8 @@ describe("public profile content safety", () => {
     expect(publicCareer).toMatch(/GraphQL Foundation/);
     expect(resumeSummary).toMatch(/nearly two decades in software engineering/i);
     expect(work.map(({ company, role, period }) => ({ company, role, period }))).toEqual([
-      { company: "Rocket", role: "Distinguished Engineer", period: "May 2025 to now" },
+      { company: "OpenAI", role: "Member of Technical Staff", period: "Aug 2026 to now" },
+      { company: "Rocket", role: "Distinguished Engineer", period: "May 2025 to Aug 2026" },
       { company: "eBay", role: "Distinguished Engineer", period: "Oct 2022 to May 2025" },
       {
         company: "PayPal",
@@ -89,6 +90,9 @@ describe("public profile content safety", () => {
     );
     expect(work.find(({ company }) => company === "Rocket")?.summary).toBe(
       "Architected Rocket’s federated GraphQL platform, which powers every key Web, Mobile, and AI assistant experience, and enabled the integration of Mr. Cooper into Rocket.",
+    );
+    expect(work.find(({ company }) => company === "OpenAI")?.summary).toBe(
+      "Build the APIs and developer tools that power OpenAI's frontier intelligence — including the Agents SDK and Codex SDK behind agent harnesses for companies and developers worldwide.",
     );
     expect(
       resumeRoles.map(({ company, title, start, end }) => ({ company, title, start, end })),

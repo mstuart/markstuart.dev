@@ -132,9 +132,9 @@ describe("structured data", () => {
       "@type": "Person",
       name: "Mark Stuart",
       url: "https://markstuart.dev",
-      jobTitle: "Distinguished Engineer",
+      jobTitle: "Member of Technical Staff",
       description:
-        "Mark Stuart, Distinguished Engineer at Rocket. Nearly two decades of platform engineering at PayPal, eBay, and Rocket — open source, talks, and occasional writing on GraphQL, API platforms, and AI tooling.",
+        "Mark Stuart, Member of Technical Staff at OpenAI, building APIs and developer tools that power OpenAI's frontier intelligence, including the Agents SDK and Codex SDK. Nearly two decades of platform engineering at PayPal, eBay, and Rocket — open source, talks, and occasional writing.",
       sameAs: [
         "https://github.com/mstuart",
         "https://www.linkedin.com/in/markastuart/",

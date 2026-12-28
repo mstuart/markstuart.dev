@@ -4,9 +4,16 @@ import type { WorkEntry } from "@/lib/types";
 // are written to complement, not repeat, the homepage hero copy.
 export const work: WorkEntry[] = [
   {
+    company: "OpenAI",
+    role: "Member of Technical Staff",
+    period: "Aug 2026 to now",
+    summary:
+      "Build the APIs and developer tools that power OpenAI's frontier intelligence — including the Agents SDK and Codex SDK behind agent harnesses for companies and developers worldwide.",
+  },
+  {
     company: "Rocket",
     role: "Distinguished Engineer",
-    period: "May 2025 to now",
+    period: "May 2025 to Aug 2026",
     summary:
       "Architected Rocket’s federated GraphQL platform, which powers every key Web, Mobile, and AI assistant experience, and enabled the integration of Mr. Cooper into Rocket.",
   },

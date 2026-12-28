@@ -21,6 +21,7 @@ function formatMonth(value: string): string {
 }
 
 const COMPANY_LOGOS: Record<string, string> = {
+  OpenAI: "/work/openai.png",
   Rocket: "/work/rocket.png",
   eBay: "/work/ebay.png",
   PayPal: "/work/paypal.png",

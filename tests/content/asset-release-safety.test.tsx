@@ -54,6 +54,7 @@ const restoredLogoPaths = [
   "talks/platformsh.png",
   "talks/thisdot.png",
   "work/ebay.png",
+  "work/openai.png",
   "work/paypal.png",
   "work/qplay.png",
   "work/rocket.png",
@@ -101,6 +102,7 @@ describe("public-release asset policy", () => {
     render(<HomePage />);
 
     const employerLinks = [
+      ["OpenAI", "https://openai.com/"],
       ["Rocket", "https://www.rocketcompanies.com/"],
       ["eBay", "https://www.ebay.com/"],
       ["PayPal", "https://www.paypal.com/"],
@@ -190,6 +192,7 @@ describe("public-release asset policy", () => {
       "public/avatar.png",
       "public/poster-cat-8bit.png",
       "public/work/ebay.png",
+      "public/work/openai.png",
       "public/work/paypal.png",
       "public/work/qplay.png",
       "public/work/rocket.png",

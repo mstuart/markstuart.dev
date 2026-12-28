@@ -108,9 +108,10 @@ export function HomePage() {
 
             <div className="mt-8 space-y-4 leading-relaxed text-zinc-600 dark:text-zinc-400">
               <p>
-                Hey! I&apos;m Mark, a Distinguished Engineer at Rocket. For nearly two decades,
-                I&apos;ve built APIs, SDKs, and Web platforms for flagship consumer products at PayPal,
-                eBay, and Rocket.
+                Hey! I&apos;m Mark, an engineer at OpenAI, building APIs and developer tools that
+                power frontier intelligence — including the Agents SDK and Codex SDK behind agent
+                harnesses for companies and developers worldwide. For nearly two decades, I&apos;ve built APIs, SDKs, and Web platforms
+                for flagship consumer products at PayPal, eBay, and Rocket.
               </p>
               <p>
                 I build developer platforms that make complex systems composable. Most of what I
@@ -125,8 +126,9 @@ export function HomePage() {
             <div className="mt-6 space-y-2 text-sm text-muted">
               <p className="flex flex-wrap items-center gap-x-2 gap-y-1.5">
                 <span>Now at</span>
-                <LogoChip name="Rocket" src="/work/rocket.png" href="https://www.rocketcompanies.com/" />
+                <LogoChip name="OpenAI" src="/work/openai.png" href="https://openai.com/" />
                 <span>previously</span>
+                <LogoChip name="Rocket" src="/work/rocket.png" href="https://www.rocketcompanies.com/" />
                 <LogoChip name="eBay" src="/work/ebay.png" href="https://www.ebay.com/" />
                 <LogoChip name="PayPal" src="/work/paypal.png" href="https://www.paypal.com/" />
                 <LogoChip name="State Farm" src="/work/statefarm.png" href="https://www.statefarm.com/" />
